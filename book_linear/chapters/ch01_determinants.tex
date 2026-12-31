@@ -153,7 +153,7 @@ $D=(2-1)(4-1)(4-2)=1\cdot3\cdot2=6$。
 {每一列的共同部分都平行于$\bm1$。}
 {\textbf{方法一：}第$j$列为$d_je_j+a_j\bm1$。全部选择对角列得$\prod_jd_j$；选两条或更多$\bm1$方向的列会重复方向而为零。只在第$i$列选择$a_i\bm1$时，其余列$e_j$固定了对应行，唯有$\bm1$的第$i$分量贡献1，所以该项为$a_i\prod_{j\ne i}d_j$。求和得
 \[\det(D+\bm1\va\T)=\prod_jd_j+\sum_i a_i\prod_{j\ne i}d_j.\]
-\textbf{方法二：}构造$K=\begin{pmatrix}1&\va\T\\-\bm1&D\end{pmatrix}$，对下方各行加首行，得块上三角$\begin{pmatrix}1&\va\T\\0&D+\bm1\va\T\end{pmatrix}$，故$\det K$就是所求。若$d_j\ne0$，作$r_1\leftarrow r_1-\sum_j(\frac{a_j}{d_j})r_{j+1}$，首行变为$(1+\sum_j \frac{a_j}{d_j},0,\ldots,0)$，因此$\det K=(\prod_jd_j)(1+\sum_j \frac{a_j}{d_j})$。展开乘积即回到无分母形式；零参数情形已由方法一证明。}
+\textbf{方法二：}构造$K=\begin{pmatrix}1&\va\T\\-\bm1&D\end{pmatrix}$。若$d_j\ne0$，先在原$K$上作$r_1\leftarrow r_1-\sum_j(\frac{a_j}{d_j})r_{j+1}$（此时下方各行为$(-1,d_je_j\T)$），首行变为$(1+\sum_j\frac{a_j}{d_j},0,\ldots,0)$；再对下方各行加首行，得块下三角$\begin{pmatrix}1+\sum_j\frac{a_j}{d_j}&0\\*&D\end{pmatrix}$，故$\det K=(\prod_jd_j)(1+\sum_j\frac{a_j}{d_j})$。展开乘积即回到无分母形式；零参数情形已由方法一证明。}
 {拆项法零参数无障碍；加边法更便于推广低秩更新。}
 {加边必须说明新行列式为何等于原式，不能任意增行增列。}
 \input{enrichment/ch01_b}
