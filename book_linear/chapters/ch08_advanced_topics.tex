@@ -173,7 +173,7 @@
 \begin{definition}{矩阵范数、谱半径与条件数}
 向量范数满足：$\norm x\ge0$且等号仅当$x=0$；$\norm{cx}=|c|\norm x$；$\norm{x+y}\le\norm x+\norm y$。常用$\norm x_1=\sum_i|x_i|$、$\norm x_2=(\sum_i|x_i|^2)^{\frac{1}{2}}$、$\norm x_\infty=\max_i|x_i|$。
 
-矩阵空间上的范数也满足这三条公理；方阵范数若另满足$\norm{AB}\le\norm A\norm B$，称次乘。对$A\in\R^{m\times n}$，输入、输出空间各指定向量范数后，诱导（算子）范数定义为$\norm A=\max_{x\ne0}\frac{\norm{Ax}_{\rm out}}{\norm x_{\rm in}}$。有限维下最大值存在，等价于在输入单位球面上取最大值。相乘时中间空间必须使用同一向量范数；方阵谱半径界还要求其输入输出使用同一范数。
+矩阵空间上的范数也满足这三条公理；方阵范数若另满足$\norm{AB}\le\norm A\norm B$，则称其为次乘矩阵范数。对$A\in\R^{m\times n}$，输入、输出空间各指定向量范数后，诱导（算子）范数定义为$\norm A=\max_{x\ne0}\frac{\norm{Ax}_{\rm out}}{\norm x_{\rm in}}$。有限维下最大值存在，等价于在输入单位球面上取最大值。相乘时中间空间必须使用同一向量范数；方阵谱半径界还要求其输入输出使用同一范数。
 
 以下$1,2,\infty$下标表示输入输出均采用相应的向量范数；Frobenius范数则按元素定义：
 \begin{equation}\begin{aligned}
